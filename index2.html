@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>HAPPY BIRTHDAY HANI CUKCAM</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <!-- ========== FRONT PAGE : SIMPLE GREETING WITH BUTTON & BACKGROUND ========== -->
+    <div id="frontPage" class="page">
+        <div class="hero-card">
+            <h1>Happy Last Teen Hanieyangg</h1>
+            <p>from khal gempak nak mampos</p>
+            <button class="click-btn" id="enterBtn">
+                tekan sini weh, ada surprise
+            </button>
+        </div>
+    </div>
+
+    <!-- ========== SECOND PAGE : PICTURE POP UPS (RANDOM POSITIONS) + ONE WISH CARD ========== -->
+    <div id="secondPage" class="page">
+        <div class="page-header">
+            <h2>wow bootsrap aku berjaya</h2>
+            <div class="scroll-hint">each gambo tu ada kata kata hikmah weh, apa kata ko tekan</div>
+        </div>
+
+        <!-- Randomly positioned images container -->
+        <div class="random-images-container" id="randomImagesContainer">
+            <!-- Images will be placed randomly via JS -->
+        </div>
+
+        <!-- SINGLE WISHES CARD (write your paragraph here) -->
+        <div class="wishes-scroll-section">
+            <div class="wishes-title">
+                <span></span> please baca karangan bm mix bi aku <span></span>
+            </div>
+            <div class="single-card-container">
+                <div class="wish-card" id="birthdayWishCard">
+                    <p id="wishParagraph">
+                        to hani khalida,<br><br>
+                        happy last teen hani khalida! thankyou so much for hearing my endless rants about the same thing over and over again, 
+                        thankyou so much for keep on surviving. 
+                        i just want to let you know that no matter what happened in your life, i'll always be here for you and 
+                        i'll never leave you. if you ever had negative thoughts of yourself, i want you to know, youre the star that glows up my bad days, 
+                        theres no regret of knowing you for these past 5 to 6 years hani. 
+                        knowing you is the best thing that happened in my life. thankyou, thankyou and thankyou for being the reason why 
+                        i choose to keep on surviving instead of ending it. i want you to know your words, your warm hugs, your existence really meant alot to me, 
+                        not just me im sure it meant alot to other people too. keep blooming as always, i love you till the end of my last breath. <br>
+                        - khaliyana gempak
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Back to top / fun button -->
+        <button class="back-btn" id="backToTopBtn"> Back to Top </button>
+    </div>
+
+    <!-- ========== POPUP MODAL FOR IMAGES ========== -->
+    <div id="imagePopup" class="popup-modal">
+        <div class="popup-content">
+            <span class="close-popup">&times;</span>
+            <img id="popupImage" src="" alt="Birthday memory">
+            <p id="popupCaption" class="popup-caption"> Special Moment </p>
+            <button class="close-btn" id="closePopupBtn">Close </button>
+        </div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
